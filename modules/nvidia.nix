@@ -4,7 +4,7 @@
   # NVIDIA Driver
   hardware.nvidia = {
     # Use legacy 580 driver for GTX 10xx series
-    package = config.boot.kernelPackages.nvidiaPackages.legacy_580;
+    branch = "legacy_580";
 
     # Important for Hyprland / Wayland
     modesetting.enable = true;
