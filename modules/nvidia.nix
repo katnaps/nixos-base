@@ -1,5 +1,3 @@
-{ config, ... }:
-
 {
   # NVIDIA Driver
   hardware.nvidia = {
